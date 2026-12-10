@@ -1,0 +1,55 @@
+{
+  "recorded_date": "2026-12-10",
+  "contracts": {
+    "passed": 14,
+    "integration_deselected": 1
+  },
+  "native_integration": {
+    "passed": 1,
+    "receipt": "native-runtime.json"
+  },
+  "frontend": {
+    "typecheck": "passed",
+    "production_build": "passed",
+    "browser_scenarios_passed": 11,
+    "test_retries": 0,
+    "viewports": [
+      320,
+      390,
+      768,
+      1440
+    ]
+  },
+  "model_evaluation": {
+    "passed": 15,
+    "total": 17,
+    "expected_source_page_hits": 12,
+    "answerable_cases": 12,
+    "known_citation_errors": [
+      "priority",
+      "viewer"
+    ]
+  },
+  "screenshots": {
+    "answer-evidence.png": {
+      "width": 1440,
+      "height": 1372,
+      "sha256": "eddab8a54eb814c6683228adb9d63e5dedc3b2b2cd43f766549d01603111c7ee"
+    },
+    "empty-workspace.png": {
+      "width": 1440,
+      "height": 1047,
+      "sha256": "c96095e1afc5c4f507a3945ede0da14e84d3a94f21af068a794d17ab93c10eda"
+    },
+    "library.png": {
+      "width": 1440,
+      "height": 1000,
+      "sha256": "39d0551198f3d5ceed3340bc987ee077571bdfc18cb9c5b5561fda211b224b2c"
+    },
+    "mobile.png": {
+      "width": 390,
+      "height": 1833,
+      "sha256": "55112fd37605f4e5af5c287b44e2b13e6569e33bf4c75de93c689d7fb3d24992"
+    }
+  }
+}

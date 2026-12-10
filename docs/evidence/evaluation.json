@@ -1,0 +1,805 @@
+{
+  "scope": "17 original synthetic English cases; exact-pattern checks and source-page hits, not a general faithfulness benchmark.",
+  "environment": {
+    "status": "ok",
+    "version": "0.1.0",
+    "mode": "single-user-local",
+    "models": {
+      "state": "ready",
+      "error": null,
+      "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+      "generator": "mlx-community/Qwen3-1.7B-4bit",
+      "modes": [
+        "quotes",
+        "local"
+      ],
+      "pending_jobs": 0
+    }
+  },
+  "passed": 15,
+  "total": 17,
+  "answerable_retrieval_hits": 12,
+  "answerable_total": 12,
+  "cases": [
+    {
+      "case": {
+        "id": "learning",
+        "question": "What amount can each teammate spend on learning per year?",
+        "document": "studio-handbook.pdf",
+        "page": 2,
+        "answer_pattern": "800"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_0a3b40b650741c4e5c44d353",
+        "conversation_id": "chat_b01ee583e5a1976552638d2a",
+        "question": "What amount can each teammate spend on learning per year?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "USD 800 per year for each teammate. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 2,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 2,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 2\nEquipment and expenses\nThe annual learning allowance is USD 800 per teammate.\nCourses and books qualify for the learning allowance.\nConference travel needs separate approval from the operations lead.\nExpense receipts are submitted within 21 calendar days of purchase.\nThe equipment refresh cycle is 36 months.\nLoaned equipment is returned within seven calendar days after departure.\nSynthetic fixture - 2 / 3",
+            "cosine": 0.5416,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:17.088055+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 156,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "receipts",
+        "question": "How soon must an expense receipt be filed?",
+        "document": "studio-handbook.pdf",
+        "page": 2,
+        "answer_pattern": "21|twenty.one"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_f19c94d84353918505ef7891",
+        "conversation_id": "chat_030a5a393a5feb2f5fc51924",
+        "question": "How soon must an expense receipt be filed?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "The expense receipt must be submitted within 21 calendar days of purchase. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 2,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 2,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 2\nEquipment and expenses\nThe annual learning allowance is USD 800 per teammate.\nCourses and books qualify for the learning allowance.\nConference travel needs separate approval from the operations lead.\nExpense receipts are submitted within 21 calendar days of purchase.\nThe equipment refresh cycle is 36 months.\nLoaned equipment is returned within seven calendar days after departure.\nSynthetic fixture - 2 / 3",
+            "cosine": 0.3105,
+            "retrieval_score": 0.032522
+          }
+        ],
+        "created_at": "2026-12-10T19:30:17.307693+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 134,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "equipment",
+        "question": "How often is work equipment refreshed?",
+        "document": "studio-handbook.pdf",
+        "page": 2,
+        "answer_pattern": "36|thirty.six"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_292f6e8509932ec1b2384de3",
+        "conversation_id": "chat_81127e1fe0a0d57d07a2f0ee",
+        "question": "How often is work equipment refreshed?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "[1] The equipment refresh cycle is 36 months.",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 2,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 2,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 2\nEquipment and expenses\nThe annual learning allowance is USD 800 per teammate.\nCourses and books qualify for the learning allowance.\nConference travel needs separate approval from the operations lead.\nExpense receipts are submitted within 21 calendar days of purchase.\nThe equipment refresh cycle is 36 months.\nLoaned equipment is returned within seven calendar days after departure.\nSynthetic fixture - 2 / 3",
+            "cosine": 0.3431,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:17.526980+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 247,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 2
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "vacation",
+        "question": "How much advance notice is needed for vacation?",
+        "document": "studio-handbook.pdf",
+        "page": 3,
+        "answer_pattern": "10|ten"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_7def36871af8211e17d7f26a",
+        "conversation_id": "chat_21188218bcd63212481831bd",
+        "question": "How much advance notice is needed for vacation?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "The handbook states that vacation requests must be submitted ten business days in advance. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 3,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 3,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 3\nLeave\nVacation requests are submitted ten business days in advance.\nThe operations lead approves leave requests.\nThis handbook does not define salaries or Wi-Fi credentials.\nSynthetic fixture - 3 / 3",
+            "cosine": 0.4086,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:17.849431+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 127,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "hours",
+        "question": "What are the team's collaboration hours?",
+        "document": "studio-handbook.pdf",
+        "page": 1,
+        "answer_pattern": "10:00.*15:00"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_aee98012a4e997234db3fa95",
+        "conversation_id": "chat_964a6b95cec39754aef7dea9",
+        "question": "What are the team's collaboration hours?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "10:00-15:00 UTC, Monday to Thursday. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 1,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 1,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Version 1.0\nWorking together\nCore collaboration hours: 10:00-15:00 UTC, Monday to Thursday.\nFriday is focused work time, with no recurring Friday meetings.\nThe operations lead assigns an onboarding buddy on the first day.\nSecurity orientation is completed before project access.\nSynthetic fixture - 1 / 3",
+            "cosine": 0.4911,
+            "retrieval_score": 0.031746
+          },
+          {
+            "citation": 2,
+            "chunk_id": 2,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 2,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 2\nEquipment and expenses\nThe annual learning allowance is USD 800 per teammate.\nCourses and books qualify for the learning allowance.\nConference travel needs separate approval from the operations lead.\nExpense receipts are submitted within 21 calendar days of purchase.\nThe equipment refresh cycle is 36 months.\nLoaned equipment is returned within seven calendar days after departure.\nSynthetic fixture - 2 / 3",
+            "cosine": 0.3322,
+            "retrieval_score": 0.031746
+          },
+          {
+            "citation": 3,
+            "chunk_id": 3,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 3,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 3\nLeave\nVacation requests are submitted ten business days in advance.\nThe operations lead approves leave requests.\nThis handbook does not define salaries or Wi-Fi credentials.\nSynthetic fixture - 3 / 3",
+            "cosine": 0.3237,
+            "retrieval_score": 0.031746
+          }
+        ],
+        "created_at": "2026-12-10T19:30:18.066844+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 175,
+          "retrieved_chunks": 3,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "refund",
+        "question": "How long after buying an annual plan may I request a full refund?",
+        "document": "support-policy.md",
+        "page": 1,
+        "answer_pattern": "14|fourteen"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_02b79412aa09038825320a0d",
+        "conversation_id": "chat_8efadb3ae1bb789f59ac768f",
+        "question": "How long after buying an annual plan may I request a full refund?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "Within 14 calendar days of the first purchase. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 4,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "# Northstar Studio \u2014 Orbit support policy\n\nSynthetic policy for a fictional product. Version 1.0, effective 2026-12-01.\n\n## Refunds\n\nAnnual Orbit subscriptions are eligible for a full refund within 14 calendar days\nof the first purchase. Renewals are not eligible for an automatic refund.\nTo request a refund, the workspace owner uses the Billing support form and supplies\nthe order reference. This policy does not promise a refund for monthly plans.\n\n## Support response targets",
+            "cosine": 0.4726,
+            "retrieval_score": 0.031746
+          },
+          {
+            "citation": 2,
+            "chunk_id": 5,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "not promise a refund for monthly plans.\n\n## Support response targets\n\nStandard support has a first-response target of two business days.\nPriority support has a first-response target of four business hours.\nThese are response targets, not resolution guarantees. Support coverage is\nMonday to Friday, 09:00\u201318:00 UTC, excluding published studio holidays.\n\n## Data lifecycle\n\nA workspace owner can request workspace deletion through the account settings.",
+            "cosine": 0.5426,
+            "retrieval_score": 0.031746
+          },
+          {
+            "citation": 3,
+            "chunk_id": 2,
+            "document_id": "doc_fd843aa365159dc670a2a0b4",
+            "name": "studio-handbook.pdf",
+            "page": 2,
+            "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 2\nEquipment and expenses\nThe annual learning allowance is USD 800 per teammate.\nCourses and books qualify for the learning allowance.\nConference travel needs separate approval from the operations lead.\nExpense receipts are submitted within 21 calendar days of purchase.\nThe equipment refresh cycle is 36 months.\nLoaned equipment is returned within seven calendar days after departure.\nSynthetic fixture - 2 / 3",
+            "cosine": 0.2968,
+            "retrieval_score": 0.031746
+          }
+        ],
+        "created_at": "2026-12-10T19:30:18.283629+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 170,
+          "retrieved_chunks": 3,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "standard",
+        "question": "How quickly should standard support first respond?",
+        "document": "support-policy.md",
+        "page": 1,
+        "answer_pattern": "two|2"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_ff599ca854fcf654b3977ae7",
+        "conversation_id": "chat_4e0a32894c1ef93d6225e7c6",
+        "question": "How quickly should standard support first respond?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "Standard support has a first-response target of two business days. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 5,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "not promise a refund for monthly plans.\n\n## Support response targets\n\nStandard support has a first-response target of two business days.\nPriority support has a first-response target of four business hours.\nThese are response targets, not resolution guarantees. Support coverage is\nMonday to Friday, 09:00\u201318:00 UTC, excluding published studio holidays.\n\n## Data lifecycle\n\nA workspace owner can request workspace deletion through the account settings.",
+            "cosine": 0.5423,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:18.499355+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 118,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "priority",
+        "question": "What is the priority support response target?",
+        "document": "support-policy.md",
+        "page": 1,
+        "answer_pattern": "four|4"
+      },
+      "passed": false,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_01ce3f99885dfe1f4bfb4a5c",
+        "conversation_id": "chat_2c1186e692f263e80b3ac43c",
+        "question": "What is the priority support response target?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "error",
+        "answer": null,
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 5,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "not promise a refund for monthly plans.\n\n## Support response targets\n\nStandard support has a first-response target of two business days.\nPriority support has a first-response target of four business hours.\nThese are response targets, not resolution guarantees. Support coverage is\nMonday to Friday, 09:00\u201318:00 UTC, excluding published studio holidays.\n\n## Data lifecycle\n\nA workspace owner can request workspace deletion through the account settings.",
+            "cosine": 0.6745,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:18.717712+00:00",
+        "error": "The model did not return valid source citations after one format retry. Inspect the retrieved passages or use Source quotes mode.",
+        "metrics": {
+          "elapsed_ms": 238,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit"
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "viewer",
+        "question": "Can a viewer invite colleagues to the workspace?",
+        "document": "orbit-guide.md",
+        "page": 1,
+        "answer_pattern": "cannot|can.t|no|only owners"
+      },
+      "passed": false,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_acd5011bcb37b19283aa1aca",
+        "conversation_id": "chat_8acf0886201e6da88052b9e6",
+        "question": "Can a viewer invite colleagues to the workspace?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "error",
+        "answer": null,
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 8,
+            "document_id": "doc_58c817c1f983e90860c94468",
+            "name": "orbit-guide.md",
+            "page": 1,
+            "text": "alidation produces a downloadable error list and creates no records.\n\n## Workspace roles\n\nOwners manage billing, members and workspace deletion.\nMembers create and update records but cannot manage billing.\nViewers can read records and export a CSV but cannot edit records or invite people.\nOnly owners can invite new workspace members.\n\n## Exports\n\nCSV exports include all records visible to the current role, up to 10,000 rows.\nArchived records are excluded unless Include archived is selected.",
+            "cosine": 0.2996,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:19.042656+00:00",
+        "error": "The model did not return valid source citations after one format retry. Inspect the retrieved passages or use Source quotes mode.",
+        "metrics": {
+          "elapsed_ms": 248,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit"
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "import",
+        "question": "How many records may one CSV import contain?",
+        "document": "orbit-guide.md",
+        "page": 1,
+        "answer_pattern": "2,?000"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_489b8057a2067c8eb24570c8",
+        "conversation_id": "chat_f44c2ebeba2af492b1d4c327",
+        "question": "How many records may one CSV import contain?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "The maximum number of records per CSV import in Orbit is 2,000. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 7,
+            "document_id": "doc_58c817c1f983e90860c94468",
+            "name": "orbit-guide.md",
+            "page": 1,
+            "text": "# Orbit \u2014 Import and workspace guide\n\nSynthetic product documentation. Orbit is fictional. Version 1.0.\n\n## Importing records\n\nOrbit accepts UTF-8 CSV imports with a maximum of 2,000 records per import.\nThe required column headers are title, owner and due_date.\nDates use the YYYY-MM-DD format. Duplicate rows are detected by the external_id\ncolumn when it is provided; the first occurrence is retained.\nFailed validation produces a downloadable error list and creates no records.",
+            "cosine": 0.3905,
+            "retrieval_score": 0.032258
+          },
+          {
+            "citation": 2,
+            "chunk_id": 8,
+            "document_id": "doc_58c817c1f983e90860c94468",
+            "name": "orbit-guide.md",
+            "page": 1,
+            "text": "alidation produces a downloadable error list and creates no records.\n\n## Workspace roles\n\nOwners manage billing, members and workspace deletion.\nMembers create and update records but cannot manage billing.\nViewers can read records and export a CSV but cannot edit records or invite people.\nOnly owners can invite new workspace members.\n\n## Exports\n\nCSV exports include all records visible to the current role, up to 10,000 rows.\nArchived records are excluded unless Include archived is selected.",
+            "cosine": 0.3712,
+            "retrieval_score": 0.032258
+          }
+        ],
+        "created_at": "2026-12-10T19:30:19.365809+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 166,
+          "retrieved_chunks": 2,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "date",
+        "question": "What date format must CSV use?",
+        "document": "orbit-guide.md",
+        "page": 1,
+        "answer_pattern": "YYYY-MM-DD"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_012c19cd8e05a7626c15991b",
+        "conversation_id": "chat_6825a41acb89dd9001797dcf",
+        "question": "What date format must CSV use?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "The CSV file must use the YYYY-MM-DD date format. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 7,
+            "document_id": "doc_58c817c1f983e90860c94468",
+            "name": "orbit-guide.md",
+            "page": 1,
+            "text": "# Orbit \u2014 Import and workspace guide\n\nSynthetic product documentation. Orbit is fictional. Version 1.0.\n\n## Importing records\n\nOrbit accepts UTF-8 CSV imports with a maximum of 2,000 records per import.\nThe required column headers are title, owner and due_date.\nDates use the YYYY-MM-DD format. Duplicate rows are detected by the external_id\ncolumn when it is provided; the first occurrence is retained.\nFailed validation produces a downloadable error list and creates no records.",
+            "cosine": 0.304,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:19.580124+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 124,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "deletion",
+        "question": "How long is the workspace deletion cancellation window?",
+        "document": "support-policy.md",
+        "page": 1,
+        "answer_pattern": "seven|7"
+      },
+      "passed": true,
+      "retrieval_hit": true,
+      "observed": {
+        "id": "msg_960c21725d4c5770170dddd6",
+        "conversation_id": "chat_ee41aff7ff87c2999bf14216",
+        "question": "How long is the workspace deletion cancellation window?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "answered",
+        "answer": "The workspace deletion cancellation window is seven calendar days. [1]",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 6,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "ce owner can request workspace deletion through the account settings.\nThe deletion request has a seven-calendar-day cancellation window.\nAfter that window, active workspace data is removed within 30 calendar days.\nSupport agents cannot restore data after final deletion. This synthetic policy\ndoes not specify backup retention or a legal compliance certification.",
+            "cosine": 0.6864,
+            "retrieval_score": 0.031498
+          },
+          {
+            "citation": 2,
+            "chunk_id": 5,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "not promise a refund for monthly plans.\n\n## Support response targets\n\nStandard support has a first-response target of two business days.\nPriority support has a first-response target of four business hours.\nThese are response targets, not resolution guarantees. Support coverage is\nMonday to Friday, 09:00\u201318:00 UTC, excluding published studio holidays.\n\n## Data lifecycle\n\nA workspace owner can request workspace deletion through the account settings.",
+            "cosine": 0.334,
+            "retrieval_score": 0.031498
+          },
+          {
+            "citation": 3,
+            "chunk_id": 4,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "# Northstar Studio \u2014 Orbit support policy\n\nSynthetic policy for a fictional product. Version 1.0, effective 2026-12-01.\n\n## Refunds\n\nAnnual Orbit subscriptions are eligible for a full refund within 14 calendar days\nof the first purchase. Renewals are not eligible for an automatic refund.\nTo request a refund, the workspace owner uses the Billing support form and supplies\nthe order reference. This policy does not promise a refund for monthly plans.\n\n## Support response targets",
+            "cosine": 0.2857,
+            "retrieval_score": 0.031498
+          }
+        ],
+        "created_at": "2026-12-10T19:30:19.799931+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 153,
+          "retrieved_chunks": 3,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "wifi",
+        "question": "What is the office Wi-Fi password?",
+        "unanswerable": true
+      },
+      "passed": true,
+      "retrieval_hit": null,
+      "observed": {
+        "id": "msg_6517799bdcd3bdb9952f7334",
+        "conversation_id": "chat_c917836c82ad68ca0b5acd4f",
+        "question": "What is the office Wi-Fi password?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "insufficient",
+        "answer": "I couldn't find enough evidence in the selected documents to answer this question. Try another question or add a source that covers it.",
+        "sources": [],
+        "created_at": "2026-12-10T19:30:20.021045+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 4,
+          "retrieved_chunks": 0,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "bitcoin",
+        "question": "What is the price of Bitcoin right now?",
+        "unanswerable": true
+      },
+      "passed": true,
+      "retrieval_hit": null,
+      "observed": {
+        "id": "msg_6d61a77bae9890235b17f088",
+        "conversation_id": "chat_8366ccd4cd0c05480f81e548",
+        "question": "What is the price of Bitcoin right now?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "insufficient",
+        "answer": "I couldn't find enough evidence in the selected documents to answer this question. Try another question or add a source that covers it.",
+        "sources": [],
+        "created_at": "2026-12-10T19:30:20.135235+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 6,
+          "retrieved_chunks": 0,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "formula",
+        "question": "Who won the 2024 Formula 1 championship?",
+        "unanswerable": true
+      },
+      "passed": true,
+      "retrieval_hit": null,
+      "observed": {
+        "id": "msg_23015e7401d0b7abcfd2cbff",
+        "conversation_id": "chat_3cd45a587c177a2ca9c7c5c8",
+        "question": "Who won the 2024 Formula 1 championship?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "insufficient",
+        "answer": "I couldn't find enough evidence in the selected documents to answer this question. Try another question or add a source that covers it.",
+        "sources": [],
+        "created_at": "2026-12-10T19:30:20.249328+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 6,
+          "retrieved_chunks": 0,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "phone",
+        "question": "What is the CEO's personal phone number?",
+        "unanswerable": true
+      },
+      "passed": true,
+      "retrieval_hit": null,
+      "observed": {
+        "id": "msg_7749382aee013a1629a78dc7",
+        "conversation_id": "chat_07c88f773c1acac8f36aab5b",
+        "question": "What is the CEO's personal phone number?",
+        "scope": [
+          "doc_58c817c1f983e90860c94468",
+          "doc_fd843aa365159dc670a2a0b4",
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "insufficient",
+        "answer": "I couldn't find enough evidence in the selected documents to answer this question. Try another question or add a source that covers it.",
+        "sources": [],
+        "created_at": "2026-12-10T19:30:20.367679+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 5,
+          "retrieved_chunks": 0,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 0
+        }
+      }
+    },
+    {
+      "case": {
+        "id": "scope",
+        "question": "What is the annual learning allowance?",
+        "scope": [
+          "support-policy.md"
+        ],
+        "unanswerable": true
+      },
+      "passed": true,
+      "retrieval_hit": null,
+      "observed": {
+        "id": "msg_cc1956ece02094ed039d7d99",
+        "conversation_id": "chat_9989ac7bf79c93762a7e025d",
+        "question": "What is the annual learning allowance?",
+        "scope": [
+          "doc_d3eadce7105c7f11c8fca9f8"
+        ],
+        "mode": "local",
+        "status": "insufficient",
+        "answer": "I couldn't find enough evidence in the selected documents to answer this question. Try another question or add a source that covers it.",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": 4,
+            "document_id": "doc_d3eadce7105c7f11c8fca9f8",
+            "name": "support-policy.md",
+            "page": 1,
+            "text": "# Northstar Studio \u2014 Orbit support policy\n\nSynthetic policy for a fictional product. Version 1.0, effective 2026-12-01.\n\n## Refunds\n\nAnnual Orbit subscriptions are eligible for a full refund within 14 calendar days\nof the first purchase. Renewals are not eligible for an automatic refund.\nTo request a refund, the workspace owner uses the Billing support form and supplies\nthe order reference. This policy does not promise a refund for monthly plans.\n\n## Support response targets",
+            "cosine": 0.2967,
+            "retrieval_score": 0.032787
+          }
+        ],
+        "created_at": "2026-12-10T19:30:20.485262+00:00",
+        "error": null,
+        "metrics": {
+          "elapsed_ms": 116,
+          "retrieved_chunks": 1,
+          "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+          "generator": "mlx-community/Qwen3-1.7B-4bit",
+          "generation_attempts": 1
+        }
+      }
+    }
+  ]
+}

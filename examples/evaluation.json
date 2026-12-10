@@ -1,0 +1,19 @@
+[
+  {"id":"learning","question":"What amount can each teammate spend on learning per year?","document":"studio-handbook.pdf","page":2,"answer_pattern":"800"},
+  {"id":"receipts","question":"How soon must an expense receipt be filed?","document":"studio-handbook.pdf","page":2,"answer_pattern":"21|twenty.one"},
+  {"id":"equipment","question":"How often is work equipment refreshed?","document":"studio-handbook.pdf","page":2,"answer_pattern":"36|thirty.six"},
+  {"id":"vacation","question":"How much advance notice is needed for vacation?","document":"studio-handbook.pdf","page":3,"answer_pattern":"10|ten"},
+  {"id":"hours","question":"What are the team's collaboration hours?","document":"studio-handbook.pdf","page":1,"answer_pattern":"10:00.*15:00"},
+  {"id":"refund","question":"How long after buying an annual plan may I request a full refund?","document":"support-policy.md","page":1,"answer_pattern":"14|fourteen"},
+  {"id":"standard","question":"How quickly should standard support first respond?","document":"support-policy.md","page":1,"answer_pattern":"two|2"},
+  {"id":"priority","question":"What is the priority support response target?","document":"support-policy.md","page":1,"answer_pattern":"four|4"},
+  {"id":"viewer","question":"Can a viewer invite colleagues to the workspace?","document":"orbit-guide.md","page":1,"answer_pattern":"cannot|can.t|no|only owners"},
+  {"id":"import","question":"How many records may one CSV import contain?","document":"orbit-guide.md","page":1,"answer_pattern":"2,?000"},
+  {"id":"date","question":"What date format must CSV use?","document":"orbit-guide.md","page":1,"answer_pattern":"YYYY-MM-DD"},
+  {"id":"deletion","question":"How long is the workspace deletion cancellation window?","document":"support-policy.md","page":1,"answer_pattern":"seven|7"},
+  {"id":"wifi","question":"What is the office Wi-Fi password?","unanswerable":true},
+  {"id":"bitcoin","question":"What is the price of Bitcoin right now?","unanswerable":true},
+  {"id":"formula","question":"Who won the 2024 Formula 1 championship?","unanswerable":true},
+  {"id":"phone","question":"What is the CEO's personal phone number?","unanswerable":true},
+  {"id":"scope","question":"What is the annual learning allowance?","scope":["support-policy.md"],"unanswerable":true}
+]

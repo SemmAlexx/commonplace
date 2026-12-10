@@ -1,0 +1,9 @@
+{
+  "actualLocalGeneration": true,
+  "generator": "mlx-community/Qwen3-1.7B-4bit",
+  "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+  "correctPdfSourcePage": true,
+  "originalPageReadable": true,
+  "answersAndVectorsSurviveRestart": true,
+  "activeAndQueuedWorkInterruptedWithoutReplay": true
+}

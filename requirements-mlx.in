@@ -1,0 +1,2 @@
+-r requirements-dev.in
+mlx-lm==0.32.2

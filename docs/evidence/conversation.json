@@ -1,0 +1,52 @@
+{
+  "id": "chat_853bce31de9454d602d9c9d8",
+  "title": "What is the annual learning allowance?",
+  "created_at": "2026-12-10T19:30:14.189734+00:00",
+  "updated_at": "2026-12-10T19:30:14.189734+00:00",
+  "messages": [
+    {
+      "id": "msg_a45725c5b2a4005ffcb59a2c",
+      "conversation_id": "chat_853bce31de9454d602d9c9d8",
+      "question": "What is the annual learning allowance?",
+      "scope": [
+        "doc_4a7e3ea2abff33e201eb5c15",
+        "doc_a0b4bfd3c8d917cf460cc4f1",
+        "doc_680a0e8f2dfa45fddc7c1e1b"
+      ],
+      "mode": "local",
+      "status": "answered",
+      "answer": "The annual learning allowance is USD 800 per teammate. [1]",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": 2,
+          "document_id": "doc_680a0e8f2dfa45fddc7c1e1b",
+          "name": "studio-handbook.pdf",
+          "page": 2,
+          "text": "Northstar Studio / Team handbook\nSYNTHETIC DEMONSTRATION / Page 2\nEquipment and expenses\nThe annual learning allowance is USD 800 per teammate.\nCourses and books qualify for the learning allowance.\nConference travel needs separate approval from the operations lead.\nExpense receipts are submitted within 21 calendar days of purchase.\nThe equipment refresh cycle is 36 months.\nLoaned equipment is returned within seven calendar days after departure.\nSynthetic fixture - 2 / 3",
+          "cosine": 0.5368,
+          "retrieval_score": 0.032258
+        },
+        {
+          "citation": 2,
+          "chunk_id": 4,
+          "document_id": "doc_a0b4bfd3c8d917cf460cc4f1",
+          "name": "support-policy.md",
+          "page": 1,
+          "text": "# Northstar Studio — Orbit support policy\n\nSynthetic policy for a fictional product. Version 1.0, effective 2026-12-01.\n\n## Refunds\n\nAnnual Orbit subscriptions are eligible for a full refund within 14 calendar days\nof the first purchase. Renewals are not eligible for an automatic refund.\nTo request a refund, the workspace owner uses the Billing support form and supplies\nthe order reference. This policy does not promise a refund for monthly plans.\n\n## Support response targets",
+          "cosine": 0.2967,
+          "retrieval_score": 0.032258
+        }
+      ],
+      "created_at": "2026-12-10T19:30:14.189734+00:00",
+      "error": null,
+      "metrics": {
+        "elapsed_ms": 212,
+        "retrieved_chunks": 2,
+        "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+        "generator": "mlx-community/Qwen3-1.7B-4bit",
+        "generation_attempts": 1
+      }
+    }
+  ]
+}

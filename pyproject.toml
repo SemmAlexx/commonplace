@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citedesk-local"
+version = "0.1.0"
+description = "A local document knowledge workspace with hybrid retrieval, citations and optional local MLX generation."
+requires-python = ">=3.13"
+license = "MIT"
+authors = [{name = "SemmAlexx"}]
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.in"]}
+
+[tool.setuptools.packages.find]
+include = ["citedesk*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not integration'"
+markers = ["integration: real model inference and local server"]
