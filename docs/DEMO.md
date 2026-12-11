@@ -1,7 +1,7 @@
 # A real document workflow
 
 The images below are browser captures of the working application. Documents and
-companies are synthetic; answers are produced by actual local model inference.
+companies are synthetic. Source quotes are extracted from actual document text; optional AI answers use actual local model inference.
 
 1. Start with an empty workspace. Choose **Try the sample workspace** or upload
    your own supported file. The library shows actual queue/indexing status.
@@ -19,25 +19,27 @@ companies are synthetic; answers are produced by actual local model inference.
 
 ## Workspace before adding documents
 
-![Actual empty CiteDesk workspace](images/empty-workspace.png)
+![Actual empty Commonplace workspace](images/empty-workspace.png)
 
 ## Answer and page evidence
 
-![Actual local Qwen3 answer, retrieved PDF passage and original page text](images/answer-evidence.png)
+![Actual source quotes and retrieved PDF passage](images/answer-evidence.png)
+
+The original full page remains available in the scrollable evidence column. Optional on-device generation is captured separately:
+
+![Actual local Qwen3 answer and PDF evidence](images/local-answer.png)
 
 ## Library and explicit parse errors
 
-This capture includes a synthetic text upload and a deliberately unreadable PDF,
-showing duplicate handling and a real parse-error state. No failing upload is
-presented as an indexed source.
+The current capture filters the three indexed synthetic documents to the handbook. The automated browser gate separately exercises real text uploads, byte deduplication and an unreadable PDF error.
 
-![Actual document library after successful and deliberately invalid uploads](images/library.png)
+![Actual document library filtered to the handbook](images/library.png)
 
 ## Mobile workspace
 
 Chromium at 390 pixels; this is viewport emulation, not a physical-device test.
 
-<img src="images/mobile.png" width="390" alt="Actual CiteDesk responsive source workspace at 390 pixels">
+<img src="images/mobile.png" width="390" alt="Actual Commonplace responsive source workspace at 390 pixels">
 
 See the [real exported conversation](evidence/conversation.json) and
 [full synthetic evaluation](evidence/evaluation.json) for the underlying observations.

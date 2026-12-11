@@ -1,4 +1,4 @@
-# CiteDesk 1.0 — user guide
+# Commonplace 1.0 — user guide
 
 A local document workspace with actual hybrid retrieval, source-page citations, portable evidence and optional on-device MLX generation.
 

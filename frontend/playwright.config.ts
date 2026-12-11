@@ -3,6 +3,9 @@ import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("../", import.meta.url));
 export default defineConfig({
   testDir: "./tests",
+  testMatch: process.env.COMMONPLACE_QUOTES_CI
+    ? "**/quotes.spec.ts"
+    : "**/workflow.spec.ts",
   workers: 1,
   retries: 0,
   timeout: 45000,
@@ -15,7 +18,9 @@ export default defineConfig({
   },
   webServer: {
     command:
-      "HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 TOKENIZERS_PARALLELISM=false .venv/bin/python -m citedesk --generator --port 8903 --data-dir .artifacts/e2e-" +
+      "HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1 TOKENIZERS_PARALLELISM=false .venv/bin/python -m citedesk " +
+      (process.env.COMMONPLACE_QUOTES_CI ? "" : "--generator ") +
+      "--port 8903 --data-dir .artifacts/e2e-" +
       Date.now(),
     cwd: root,
     url: "http://127.0.0.1:8903/api/health",

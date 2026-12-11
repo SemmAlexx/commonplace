@@ -24,7 +24,7 @@ def build():
         stream = DecodedStreamObject()
         stream.set_data("\n".join(commands).encode("ascii"))
         page[NameObject("/Contents")] = writer._add_object(stream)
-    writer.add_metadata({"/Title": "Northstar Studio - Synthetic Team Handbook", "/Author": "CiteDesk demo", "/Subject": "Original synthetic portfolio fixture"})
+    writer.add_metadata({"/Title": "Northstar Studio - Synthetic Team Handbook", "/Author": "Commonplace demo", "/Subject": "Original synthetic portfolio fixture"})
     path = Path(__file__).resolve().parents[1] / "examples/studio-handbook.pdf"
     with path.open("wb") as output:
         writer.write(output)

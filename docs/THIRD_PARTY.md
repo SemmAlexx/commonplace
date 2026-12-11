@@ -1,8 +1,6 @@
 # Dependencies, models and rights
 
-Review date: **2026-12-10**. The original application, geometric SVG icons, CSS
-illustration, synthetic documents and application captures were created for this
-project and are MIT-licensed. No private project code or client documents were
+Review date: **2026-12-10**. The original application, synthetic documents and application captures were created for this project and are MIT-licensed. The current interface uses Phosphor React 2.1.10 icons (MIT). Its system serif fonts are not bundled. A generated image under docs/design is a labelled visual design reference, never an application capture. No private project code or client documents were
 copied. There are no stock photographs, externally loaded fonts or vendored model
 weights in the repository. The PDF fixture uses a standard PDF core font without
 embedding a font asset; its original source builder is included.

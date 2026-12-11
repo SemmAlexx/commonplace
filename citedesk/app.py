@@ -70,7 +70,7 @@ def create_app(settings=None):
         yield
         workspace.stop()
 
-    app = FastAPI(title="CiteDesk", version="0.1.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url="/api/openapi.json")
+    app = FastAPI(title="Commonplace", version="1.2.0", lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url="/api/openapi.json")
     app.state.store, app.state.workspace = store, workspace
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=["127.0.0.1", "localhost"])
     app.add_middleware(BodyLimit)
@@ -120,7 +120,7 @@ def create_app(settings=None):
 
     @app.get("/api/health")
     def health():
-        return {"status": "ok", "version": "0.1.0", "mode": "single-user-local", "models": workspace.status()}
+        return {"status": "ok", "version": "1.2.0", "mode": "single-user-local", "models": workspace.status()}
 
     @app.get("/api/documents")
     def documents():
@@ -209,7 +209,7 @@ def create_app(settings=None):
         value = store.conversation(conversation_id)
         if not value:
             raise HTTPException(404, "Conversation not found.")
-        return Response(json.dumps({"application": "CiteDesk 0.1.0", "scope": "Local document observations; citation presence is not a factual accuracy guarantee.", "conversation": value}, indent=2), media_type="application/json", headers={"Content-Disposition": 'attachment; filename="citedesk-conversation.json"'})
+        return Response(json.dumps({"application": "Commonplace 1.2.0", "scope": "Local document observations; citation presence is not a factual accuracy guarantee.", "conversation": value}, indent=2), media_type="application/json", headers={"Content-Disposition": 'attachment; filename="commonplace-conversation.json"'})
 
     built = ROOT / "frontend" / "dist"
     if (built / "assets").exists():

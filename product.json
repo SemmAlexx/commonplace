@@ -1,6 +1,6 @@
 {
   "slug": "citedesk",
-  "name": "CiteDesk",
+  "name": "Commonplace",
   "tagline": "Your documents. Answers with sources.",
   "summary": "A local document workspace with actual hybrid retrieval, source-page citations, portable evidence and optional on-device MLX generation.",
   "stack": "React \u00b7 TypeScript \u00b7 FastAPI \u00b7 SQLite FTS5 \u00b7 ONNX \u00b7 MLX",
@@ -28,12 +28,16 @@
     [
       "docs/images/mobile.png",
       "Mobile"
+    ],
+    [
+      "docs/images/local-answer.png",
+      "Actual optional local MLX answer"
     ]
   ],
   "video": "docs/walkthrough.webm",
   "guide": "docs/DEMO.md",
   "verification": "docs/VERIFICATION.md",
-  "checks": "14 contract checks, one native model/restart scenario and 11 Chromium workflows; the separate synthetic model evaluation retains its observed 15/17 result",
+  "checks": "14 contract checks, one native MLX model/restart scenario and 11 Chromium source-quotes workflows; the separate historical synthetic model evaluation retains its observed 15/17 result",
   "flow": [
     "Load the synthetic documents or upload text-based PDF, Markdown or text files.",
     "Choose which documents a question may use and run actual semantic + keyword retrieval.",
@@ -43,5 +47,7 @@
   "boundary": "English, text-based files and one local user. No OCR, cloud synchronization or hosted service. Source quotes are extractive; generated answers can fail citation checks and be withheld. The published 15/17 model-evaluation result is not general accuracy.",
   "state": "Keep private .citedesk state for documents/history. Model weights are separately downloaded into .models and never included in releases. Stop the worker before copying workspace files.",
   "access": "No provider key or sign-in is needed. Install uses source-quotes mode by default. Add --with-generator to both install and start for actual MLX generation on Apple Silicon.",
-  "version": "1.0.0"
+  "version": "1.2.0",
+  "previousName": "CiteDesk",
+  "repositorySlug": "commonplace"
 }

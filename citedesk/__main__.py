@@ -4,7 +4,7 @@ from .config import Settings
 
 
 def main():
-    parser = argparse.ArgumentParser(description="CiteDesk local knowledge workspace")
+    parser = argparse.ArgumentParser(description="Commonplace local knowledge workspace")
     parser.add_argument("command", choices=["serve", "prepare"], nargs="?", default="serve")
     parser.add_argument("--port", type=int, default=8792)
     parser.add_argument("--data-dir", type=Path, default=Path(".citedesk"))

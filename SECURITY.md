@@ -1,6 +1,6 @@
 # Local workspace scope
 
-CiteDesk 0.1 is a single-user loopback application. Its document allowlist and body
+Commonplace 0.1 is a single-user loopback application. Its document allowlist and body
 limits are not a hardened hostile-file sandbox. Keep the loopback binding and do
 not expose this unauthenticated demo as a public upload or inference service.
 

@@ -27,7 +27,7 @@ class Workspace:
             fcntl.flock(self.lockfile, fcntl.LOCK_EX | fcntl.LOCK_NB)
         except BlockingIOError:
             self.lockfile.close()
-            raise RuntimeError("Another CiteDesk process already owns this workspace.") from None
+            raise RuntimeError("Another Commonplace process already owns this workspace.") from None
         self.store.recover()
         self.thread.start()
 

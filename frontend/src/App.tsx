@@ -302,18 +302,10 @@ export default function App() {
       <a className="skip-link" href="#workspace">
         Skip to workspace
       </a>
-      <aside className="sidebar">
-        <a className="brand" href="/" aria-label="CiteDesk home">
-          <span className="brand-icon">
-            <Icon name="book" size={24} />
-          </span>
-          CiteDesk<span className="brand-label">LOCAL</span>
-        </a>
-        <button className="new-chat" onClick={fresh}>
-          <Icon name="plus" />
-          New conversation<kbd>↵</kbd>
-        </button>
-        <p className="nav-label">YOUR WORKSPACE</p>
+      <header className="commonplace-masthead">
+        <a className="brand" href="/" aria-label="Commonplace home">
+          Commonplace
+        </a>{" "}
         <nav aria-label="Workspace navigation">
           {(
             [
@@ -321,14 +313,13 @@ export default function App() {
               ["library", "book", "Document library"],
               ["history", "clock", "Conversations"],
             ] as const
-          ).map(([key, icon, label]) => (
+          ).map(([key, _icon, label]) => (
             <button
               aria-label={label}
               className={"nav-item " + (view === key ? "selected" : "")}
               key={key}
               onClick={() => setView(key)}
             >
-              <Icon name={icon} />
               {label}
               {key === "library" && (
                 <span className="nav-counter">{docs.length}</span>
@@ -336,136 +327,12 @@ export default function App() {
             </button>
           ))}
         </nav>
-        <div className="sources-heading">
-          <span>SELECTED SOURCES</span>
-          <span>
-            {selected.length}/{readyDocs.length}
-          </span>
-        </div>
-        <div className="sidebar-documents">
-          {!docs.length ? (
-            <div className="sidebar-empty">
-              <Icon name="file" size={26} />
-              <p>
-                Your library is ready
-                <br />
-                for its first document.
-              </p>
-            </div>
-          ) : (
-            docs.map((doc) => (
-              <label
-                className={
-                  "source-option " +
-                  (selected.includes(doc.id) ? "checked" : "")
-                }
-                key={doc.id}
-              >
-                <input
-                  aria-label={"Use " + doc.name}
-                  type="checkbox"
-                  disabled={doc.status !== "ready"}
-                  checked={selected.includes(doc.id)}
-                  onChange={() => toggle(doc.id)}
-                />
-                <Icon name="file" size={17} />
-                <span>
-                  <strong>{doc.name}</strong>
-                  <small>
-                    {doc.status === "ready"
-                      ? doc.pages +
-                        " " +
-                        (doc.extension === "pdf" ? "pages" : "text section") +
-                        " · " +
-                        doc.chunks +
-                        " passages"
-                      : doc.status === "error"
-                        ? "Needs attention"
-                        : doc.status === "queued"
-                          ? "Queued for indexing"
-                          : "Indexing locally…"}
-                  </small>
-                </span>
-                {doc.status === "ready" && <span className="source-dot" />}
-              </label>
-            ))
-          )}
-        </div>
-        <button
-          className="sidebar-upload"
-          onClick={() => uploadRef.current?.click()}
-          disabled={busy || !ready}
-        >
-          <Icon name="upload" size={15} />
-          Add documents
+        <button className="new-chat" onClick={fresh}>
+          <Icon name="plus" />
+          New conversation
         </button>
-        <div className="sidebar-footer">
-          <span className={"status-dot " + (ready ? "green" : "")} />
-          <span>
-            {ready
-              ? "Local workspace ready"
-              : health?.models.state === "unavailable"
-                ? "Models unavailable"
-                : "Loading local models…"}
-          </span>
-          <p>
-            Your documents stay on this server.
-            <br />
-            No cloud model calls.
-          </p>
-          <a
-            href="https://github.com/SemmAlexx/citedesk"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Source & setup <Icon name="arrow" size={13} />
-          </a>
-        </div>
-      </aside>
+      </header>
       <main id="workspace" className="main">
-        <header className="topbar">
-          <div className="breadcrumbs">
-            Workspace<span>/</span>
-            <strong>
-              {view === "workspace"
-                ? "Ask your knowledge"
-                : view === "library"
-                  ? "Document library"
-                  : "Conversations"}
-            </strong>
-          </div>
-          <span className="local-pill">
-            <Icon name="shield" size={13} />
-            Local inference
-          </span>
-        </header>
-        <div className="page-heading">
-          <div>
-            <p className="eyebrow">A LITTLE CLARITY, WITH EVERY ANSWER</p>
-            <h1>
-              {view === "workspace"
-                ? "Ask your knowledge."
-                : view === "library"
-                  ? "A home for your documents."
-                  : "Pick up where you left off."}
-            </h1>
-            <p>
-              {view === "workspace"
-                ? "Answers from your documents. Sources you can actually open."
-                : view === "library"
-                  ? "PDFs, Markdown and text. Indexed locally, ready when you are."
-                  : "Saved on this server, with the original questions and retrieved evidence."}
-            </p>
-          </div>
-          <button
-            className="button secondary"
-            onClick={() => uploadRef.current?.click()}
-            disabled={busy || !ready}
-          >
-            <Icon name="upload" size={15} />
-            Upload document
-          </button>
-        </div>
         <input
           ref={uploadRef}
           className="visually-hidden"
@@ -502,38 +369,115 @@ export default function App() {
         )}
         {view === "workspace" && (
           <div className="workspace-grid">
-            <section className="chat-panel" aria-label="Conversation workspace">
-              <div className="chat-toolbar">
+            <aside className="source-rail" aria-label="Document selection">
+              {" "}
+              <div className="sources-heading">
+                <h2>Sources</h2>
                 <span>
-                  <Icon name="chat" size={16} />
-                  {conversationId ? "Conversation" : "New conversation"}
+                  Selected {selected.length} / {readyDocs.length}
                 </span>
-                <span className="mode-tag">
-                  {mode === "local"
-                    ? "Qwen3 · on device"
-                    : "Source quotes · no generation"}
+              </div>
+              <p className="source-instructions">
+                Choose the documents to search for answers.
+              </p>
+              <div className="sidebar-documents">
+                {!docs.length ? (
+                  <div className="sidebar-empty">
+                    <Icon name="file" size={26} />
+                    <p>
+                      Your library is ready
+                      <br />
+                      for its first document.
+                    </p>
+                  </div>
+                ) : (
+                  docs.map((doc) => (
+                    <label
+                      className={
+                        "source-option " +
+                        (selected.includes(doc.id) ? "checked" : "")
+                      }
+                      key={doc.id}
+                    >
+                      <input
+                        aria-label={"Use " + doc.name}
+                        type="checkbox"
+                        disabled={doc.status !== "ready"}
+                        checked={selected.includes(doc.id)}
+                        onChange={() => toggle(doc.id)}
+                      />
+                      <Icon name="file" size={17} />
+                      <span>
+                        <strong>{doc.name}</strong>
+                        <small>
+                          {doc.status === "ready"
+                            ? doc.pages +
+                              " " +
+                              (doc.extension === "pdf"
+                                ? "pages"
+                                : "text section") +
+                              " · " +
+                              doc.chunks +
+                              " passages"
+                            : doc.status === "error"
+                              ? "Needs attention"
+                              : doc.status === "queued"
+                                ? "Queued for indexing"
+                                : "Indexing locally…"}
+                        </small>
+                      </span>
+                      {doc.status === "ready" && (
+                        <span className="source-dot" />
+                      )}
+                    </label>
+                  ))
+                )}
+              </div>
+              <button
+                className="sidebar-upload"
+                onClick={() => uploadRef.current?.click()}
+                disabled={busy || !ready}
+              >
+                <Icon name="upload" size={15} />
+                Upload document
+              </button>
+              <div className="sidebar-footer">
+                <span className={"status-dot " + (ready ? "green" : "")} />
+                <span>
+                  {ready
+                    ? "Local workspace ready"
+                    : health?.models.state === "unavailable"
+                      ? "Models unavailable"
+                      : "Loading local models…"}
                 </span>
+                <p>
+                  Your documents stay on this server.
+                  <br />
+                  No cloud model calls.
+                </p>
+                <a
+                  href="https://github.com/SemmAlexx/commonplace"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Source & setup <Icon name="arrow" size={13} />
+                </a>
+              </div>
+            </aside>
+            <section className="chat-panel" aria-label="Conversation workspace">
+              <div className="reading-heading">
+                <h1>Ask your knowledge.</h1>
+                <p>
+                  Answers from your documents. Sources you can actually open.
+                </p>
               </div>
               <div className="chat-body">
                 {!messages.length ? (
                   <div className="welcome">
-                    <div className="welcome-symbol">
-                      <Icon name="book" size={34} />
-                      <span className="small-sparkle">
-                        <Icon name="sparkle" size={15} />
-                      </span>
-                    </div>
-                    <p className="eyebrow">
-                      LESS SEARCHING. MORE UNDERSTANDING.
-                    </p>
-                    <h2>
-                      Your documents.
-                      <br />A little more useful.
-                    </h2>
+                    <h2>Start with your sources.</h2>
                     <p>
-                      Bring your handbooks, guides and policies.
-                      <br />
-                      Ask a question. Follow the evidence.
+                      Select documents, ask a question and inspect the original
+                      passage.
                     </p>
                     {!docs.length ? (
                       <button
@@ -579,20 +523,15 @@ export default function App() {
                     {messages.map((message) => (
                       <article key={message.id} className="exchange">
                         <div className="question-row">
-                          <span className="avatar human">YOU</span>
                           <div>{message.question}</div>
                         </div>
                         <div className="answer-row">
-                          <span className="avatar assistant">
-                            <Icon name="book" size={17} />
-                          </span>
                           <div className="answer-content">
                             <div className="answer-label">
-                              CiteDesk{" "}
                               <span>
                                 {message.mode === "local"
-                                  ? "LOCAL MODEL"
-                                  : "SOURCE QUOTES"}
+                                  ? "Local AI answer"
+                                  : "Source quotes"}
                               </span>
                             </div>
                             {active(message) ? (
@@ -742,10 +681,7 @@ export default function App() {
             </section>
             <aside className="evidence-panel" aria-label="Source evidence">
               <div className="evidence-heading">
-                <span>
-                  <Icon name="link" size={16} />
-                  Evidence, not guesswork
-                </span>
+                <span>Evidence</span>
                 {source && (
                   <button
                     aria-label="Close source"
@@ -758,6 +694,9 @@ export default function App() {
                   </button>
                 )}
               </div>
+              <p className="evidence-intro">
+                A source passage from your selected documents.
+              </p>
               {source ? (
                 <div className="source-detail">
                   <div className="source-type">
@@ -821,15 +760,6 @@ export default function App() {
                 </div>
               ) : (
                 <div className="evidence-empty">
-                  <div className="evidence-illustration">
-                    <span className="paper paper-back" />
-                    <span className="paper paper-front">
-                      <i />
-                      <i />
-                      <i />
-                      <b>[1]</b>
-                    </span>
-                  </div>
                   <h3>Every answer has a trail.</h3>
                   <p>
                     When you ask a question, relevant passages appear here. Open
@@ -850,13 +780,24 @@ export default function App() {
                 </div>
               )}
               <div className="evidence-footer">
-                CiteDesk 0.1 · English document demo
+                Commonplace 1.2 · English · one local workspace
               </div>
             </aside>
           </div>
         )}
         {view === "library" && (
           <section className="library-panel">
+            <div className="section-heading">
+              <h1>Document library</h1>
+              <button
+                className="button secondary"
+                onClick={() => uploadRef.current?.click()}
+                disabled={busy || !ready}
+              >
+                <Icon name="upload" size={16} />
+                Upload document
+              </button>
+            </div>
             <div className="section-bar">
               <span>
                 {docs.length} documents{" "}
@@ -955,6 +896,7 @@ export default function App() {
         )}
         {view === "history" && (
           <section className="history-panel">
+            <h1>Conversations</h1>
             <div className="section-bar">
               <span>{conversations.length} recent conversations</span>
               <button className="button secondary" onClick={fresh}>

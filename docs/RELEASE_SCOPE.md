@@ -1,4 +1,4 @@
-# CiteDesk 1.0 — released scope
+# Commonplace 1.0 — released scope
 
 ## Delivered product
 

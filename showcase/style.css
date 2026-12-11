@@ -1,2 +1,335 @@
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:#f4f6f7;color:#172d3a;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:4px}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible,video:focus-visible{outline:3px solid #17775f;outline-offset:5px}.top{display:flex;justify-content:space-between;align-items:center;gap:24px;max-width:1400px;margin:auto;padding:24px 40px;border-bottom:1px solid #dce4e7}.brand{display:flex;align-items:center;gap:10px;font-size:23px;font-weight:750;text-decoration:none;letter-spacing:-.8px}.mark{display:grid;place-items:center;background:#183645;color:#b9e7c1;width:34px;height:38px;border-radius:9px;font-size:20px}nav{display:flex;flex-wrap:wrap;gap:26px;font-size:14px;font-weight:600}nav a{text-decoration:none}main{max-width:1360px;margin:auto;padding:0 40px}.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;padding:72px 0 64px;align-items:center}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:700;color:#377560;margin:0 0 16px}h1{font-size:clamp(40px,4.5vw,65px);line-height:1.08;letter-spacing:-2.8px;margin:0 0 24px;max-width:12ch}h2{font-size:36px;line-height:1.2;letter-spacing:-1.1px;margin:0 0 18px}h3{font-size:20px;margin-top:0}.lead{font-size:20px;color:#4a6473;margin:0 0 20px}.stack{font-size:14px;font-weight:600;color:#526d79}.actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 20px}.button{padding:13px 18px;border:1px solid #b8c8cf;border-radius:8px;text-decoration:none;font-size:14px;font-weight:650}.primary{background:#193d4a;color:#fff;border-color:#193d4a}.caption{font-size:13px;color:#617582;line-height:1.6}.hero figure{margin:0;background:#e6eeee;border:1px solid #cfdcde;padding:14px;border-radius:18px;min-width:0}.hero img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;object-position:top;border:1px solid #d1dee4;border-radius:8px;background:white}.hero figcaption{font-size:12px;color:#586f7b;margin-top:10px;text-align:center}section{padding:55px 0;border-bottom:1px solid #dce4e7}.section-title{max-width:760px;margin-bottom:28px}.section-title>p:not(.eyebrow){color:#4a6473}.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin:34px 0 0;padding:0}.steps li{border-top:2px solid #b4cec4;padding-top:20px}.step-number{font-size:13px;color:#31735c;font-weight:700}.steps p{margin:12px 0 0}.video-card{padding:18px;border:1px solid #d4dfe3;border-radius:16px;background:#e9eff1}video{display:block;width:100%;max-height:720px;background:#172d3a;border-radius:10px}.video-card .caption{margin:10px 0 0}.gallery{margin-top:36px}.gallery [role=tablist]{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.gallery button{border:1px solid #c2d2d8;background:#fff;color:#324f5d;border-radius:7px;padding:10px 14px;font-size:14px}.gallery button[aria-selected=true]{background:#193d4a;color:white;border-color:#193d4a}#product-screen{background:white;padding:18px;border:1px solid #d4dfe3;border-radius:12px}#gallery-image{display:block;width:100%;height:auto;max-height:850px;object-fit:contain;object-position:top}.quality{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}.quality-links{display:flex;flex-direction:column;justify-content:center;gap:16px;font-weight:600;font-size:15px}.quality-links a{padding:14px 0;border-bottom:1px solid #c7d7db}.run-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.run-card{background:#fff;border:1px solid #d4dfe3;border-radius:12px;padding:26px;min-width:0}pre{margin:18px 0;padding:18px;background:#edf2f4;border:1px solid #dbe4e8;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.8;font-size:13px}p code{overflow-wrap:anywhere;font-size:14px}.copy{padding:9px 13px;background:#fff;border:1px solid #adc2cb;border-radius:6px;color:#234654;font-size:14px}.note{background:#e3eeea;padding:20px;border-left:3px solid #3f876d;border-radius:6px}.boundary{max-width:900px;padding:50px 0}.boundary p:not(.eyebrow){color:#526c79}footer{display:flex;justify-content:space-between;gap:24px;padding:28px 0 40px;color:#526d79;font-size:13px}footer>div{display:flex;flex-wrap:wrap;gap:20px}@media(max-width:950px){.hero{grid-template-columns:1fr;gap:32px;padding-top:45px}h1{max-width:17ch}.hero img{max-height:650px}.steps{grid-template-columns:1fr 1fr}.quality{grid-template-columns:1fr;gap:16px}}@media(max-width:600px){.top{align-items:flex-start;padding:20px;gap:18px;flex-direction:column}.brand{font-size:22px}nav{gap:20px;font-size:13px}main{padding:0 20px}section{padding:38px 0}.hero{padding:38px 0;gap:26px}h1{font-size:43px;letter-spacing:-1.8px}h2{font-size:29px}.lead{font-size:18px}.actions{flex-direction:column}.button{text-align:center}.hero figure{padding:8px}.steps{grid-template-columns:1fr;gap:22px}.steps li{padding-top:12px}.steps p{margin-top:7px}.video-card{padding:8px}.run-grid{grid-template-columns:1fr}.run-card{padding:20px}#product-screen{padding:8px}footer{flex-direction:column}.gallery button{padding:9px 11px;font-size:13px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  color: #302218;
+  background: #fbf6ed;
+  font:
+    19px/1.7 Georgia,
+    "Times New Roman",
+    serif;
+}
+a {
+  color: #691813;
+  text-underline-offset: 5px;
+}
+header {
+  padding: 25px 4vw;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  border-bottom: 1px solid #cbb69e;
+  flex-wrap: wrap;
+}
+.brand {
+  font:
+    40px/1 "Times New Roman",
+    serif;
+  text-decoration: none;
+  letter-spacing: -1.5px;
+}
+header > span {
+  font:
+    12px Arial,
+    sans-serif;
+  color: #785e49;
+}
+nav {
+  margin-left: auto;
+  display: flex;
+  gap: 23px;
+  font-size: 16px;
+}
+main {
+  max-width: 1520px;
+  margin: auto;
+  padding: 0 4vw;
+}
+article {
+  padding-top: 55px;
+}
+.opening,
+.reading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 250px;
+  gap: 70px;
+}
+.opening {
+  align-items: end;
+  margin-bottom: 45px;
+}
+.opening > div > p:not(.folio) {
+  max-width: 800px;
+  font-size: 22px;
+}
+.folio {
+  font:
+    12px/1.7 Arial,
+    sans-serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #7d3c2b;
+}
+h1 {
+  font:
+    clamp(42px, 5vw, 76px) / 1.05 "Times New Roman",
+    serif;
+  font-weight: 400;
+  letter-spacing: -2px;
+  color: #5b100c;
+  margin: 20px 0 30px;
+}
+h2 {
+  font:
+    clamp(30px, 3vw, 43px) / 1.2 "Times New Roman",
+    serif;
+  font-weight: 400;
+  color: #60150e;
+  margin: 20px 0 25px;
+}
+h3 {
+  font-size: 25px;
+  font-weight: 400;
+  margin: 8px 0;
+  color: #6a2519;
+}
+.margin {
+  border-left: 1px solid #bda184;
+  padding-left: 24px;
+  font-size: 16px;
+  color: #72543c;
+  min-width: 0;
+}
+.margin p:first-child {
+  margin-top: 0;
+}
+.margin a {
+  font-size: 16px;
+}
+figure {
+  margin: 0;
+  min-width: 0;
+}
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #d5c2a8;
+}
+figcaption {
+  font-size: 14px;
+  color: #795d43;
+  padding: 13px 0;
+  max-width: 1000px;
+}
+.reading {
+  padding: 55px 0;
+  align-items: start;
+  border-bottom: 1px solid #cdb99e;
+}
+.reading > section {
+  max-width: 950px;
+}
+.reading > section > p {
+  max-width: 790px;
+}
+blockquote {
+  border-left: 3px solid #8f4a36;
+  padding: 15px 25px;
+  margin: 30px 0;
+  background: #f5e9d9;
+  font-size: 25px;
+  line-height: 1.5;
+}
+cite {
+  font-size: 14px;
+  display: block;
+  margin-top: 15px;
+  color: #775039;
+  font-style: normal;
+}
+#modes {
+  padding: 50px 0 15px;
+}
+.mode-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  margin: 30px 0 35px;
+}
+.mode-columns p {
+  font-size: 18px;
+  max-width: 620px;
+}
+.install {
+  padding: 45px 0;
+  max-width: 950px;
+}
+.install p {
+  font-size: 18px;
+}
+pre {
+  padding: 25px;
+  background: #f2e6d7;
+  border: 1px solid #ccb08e;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font:
+    15px/1.9 ui-monospace,
+    monospace;
+  color: #4f2c1a;
+}
+button {
+  font:
+    15px Arial,
+    sans-serif;
+  background: #6a1d15;
+  color: #fff;
+  border: 1px solid #6a1d15;
+  border-radius: 3px;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+#copy-status {
+  font-size: 14px;
+  margin-left: 18px;
+}
+code {
+  font-size: 14px;
+}
+details {
+  padding: 25px 0 45px;
+  border-top: 1px solid #cdb99e;
+  font-size: 16px;
+}
+summary {
+  color: #702d1f;
+  cursor: pointer;
+}
+video {
+  display: block;
+  max-width: 100%;
+  width: 1000px;
+}
+footer {
+  border-top: 1px solid #cbb69e;
+  padding: 24px 4vw;
+  font:
+    12px/1.6 Arial,
+    sans-serif;
+  color: #7a5d43;
+}
+:focus-visible {
+  outline: 3px solid #8b3625;
+  outline-offset: 5px;
+}
+@media (max-width: 850px) {
+  header {
+    gap: 20px;
+  }
+  nav {
+    margin-left: 0;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+  .opening,
+  .reading {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+  .opening .margin {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+  }
+  .opening .margin p {
+    margin-bottom: 0;
+  }
+  .opening > div > p:not(.folio) {
+    font-size: 20px;
+  }
+  .reading {
+    padding: 35px 0;
+  }
+  .mode-columns {
+    gap: 30px;
+  }
+  .library .margin {
+    max-width: 650px;
+  }
+  article {
+    padding-top: 35px;
+  }
+}
+@media (max-width: 550px) {
+  body {
+    font-size: 17px;
+  }
+  main {
+    padding: 0 18px;
+  }
+  header {
+    padding: 22px 18px;
+    gap: 15px;
+  }
+  .brand {
+    font-size: 35px;
+  }
+  header > span {
+    font-size: 11px;
+  }
+  nav {
+    font-size: 14px;
+    gap: 18px;
+  }
+  h1 {
+    letter-spacing: -1px;
+  }
+  h2 {
+    font-size: 32px;
+  }
+  .opening .margin {
+    display: block;
+    font-size: 14px;
+  }
+  .opening .margin a {
+    display: inline-block;
+    margin-top: 15px;
+  }
+  .mode-columns {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  .mode-columns p,
+  .install p {
+    font-size: 17px;
+  }
+  .folio {
+    font-size: 10px;
+  }
+  figcaption {
+    font-size: 12px;
+  }
+  blockquote {
+    font-size: 21px;
+    padding: 12px 17px;
+  }
+  pre {
+    font-size: 12px;
+    padding: 17px;
+  }
+  .margin {
+    font-size: 15px;
+  }
+  .install {
+    padding: 30px 0;
+  }
+  #copy-status {
+    display: block;
+    margin: 12px 0;
+  }
+  footer {
+    padding: 20px 18px;
+  }
+}

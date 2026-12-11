@@ -172,7 +172,7 @@ test("history reloads and downloads actual conversation evidence", async ({
     .click();
   const file = await download;
   const text = await fs.readFile((await file.path())!, "utf8");
-  expect(text).toContain("CiteDesk 0.1.0");
+  expect(text).toContain("Commonplace 1.2.0");
   expect(text).toContain("studio-handbook.pdf");
 });
 

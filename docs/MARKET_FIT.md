@@ -15,7 +15,7 @@ A live, newest-first search for `RAG` in job titles returned examples including:
 
 They request combinations of document processing, retrieval, source traceability,
 evaluation, Python and application delivery. Several explicitly expect production
-experience beyond a basic chatbot demonstration. CiteDesk demonstrates a bounded
+experience beyond a basic chatbot demonstration. Commonplace demonstrates a bounded
 implementation and publishes its checks; it does not claim to meet all requirements
 of those senior roles, provide Arabic coverage, or represent work for those clients.
 

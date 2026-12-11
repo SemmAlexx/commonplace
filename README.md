@@ -1,6 +1,6 @@
-# CiteDesk
+# Commonplace
 
-**Local product release 1.0** · [Watch the real product](https://semmalexx.github.io/citedesk/) · [Download release](https://github.com/SemmAlexx/citedesk/releases/tag/v1.0.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
+**Local product release 1.2** · [Watch the real product](https://semmalexx.github.io/commonplace/) · [Download release](https://github.com/SemmAlexx/commonplace/releases/tag/v1.2.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
 The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.
 
@@ -10,7 +10,7 @@ generation and inspectable page-level citations.
 
 **React · TypeScript · FastAPI · SQLite FTS5 · FastEmbed / ONNX · MLX**
 
-![Actual CiteDesk workspace answering from page two of the synthetic handbook](docs/images/answer-evidence.png)
+![Actual Commonplace workspace answering from page two of the synthetic handbook](docs/images/answer-evidence.png)
 
 Original portfolio project by [SemmAlexx](https://github.com/SemmAlexx). All bundled
 company/product documents are fictional. No client work or production deployment
@@ -21,7 +21,7 @@ is claimed. [Why this project fits current Upwork demand](docs/MARKET_FIT.md).
 1. Upload a text-based PDF, UTF-8 Markdown or text file, or load the three original
    sample documents. Real indexing state, file hashing and duplicate detection are
    shown in the library.
-2. Select the documents a question may use. CiteDesk combines **384-dimensional
+2. Select the documents a question may use. Commonplace combines **384-dimensional
    MiniLM semantic vectors and SQLite FTS5 keyword search** using reciprocal-rank
    fusion. Only selected documents enter retrieval.
 3. Choose **Local AI answer** for actual Qwen3-1.7B MLX generation, or **Source quotes**
@@ -48,8 +48,8 @@ Verified with macOS / Apple Silicon, Python **3.13.7**, Node.js **26.7.0** and n
 No API keys, paid accounts or cloud model providers are required.
 
 ```bash
-git clone https://github.com/SemmAlexx/citedesk.git
-cd citedesk
+git clone https://github.com/SemmAlexx/commonplace.git
+cd commonplace
 python3.13 -m venv .venv
 .venv/bin/python -m pip install --require-hashes -r requirements-mlx.lock
 .venv/bin/python -m citedesk prepare --with-generator

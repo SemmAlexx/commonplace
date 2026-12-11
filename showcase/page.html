@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self'; media-src 'self'; script-src 'self'; style-src 'self'; base-uri 'none'; object-src 'none'"
+    />
+    <title>Commonplace — notes with a source</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <a href="#" class="brand">Commonplace</a
+      ><span>A local reading workspace / {{VERSION}}</span>
+      <nav>
+        <a href="#read">Read</a><a href="#modes">Two modes</a
+        ><a href="#install">Install</a><a href="{{REPO}}">Source ↗</a>
+      </nav>
+    </header>
+    <main>
+      <article>
+        <div class="opening">
+          <div>
+            <p class="folio">Field note 01 · Documents, questions, passages</p>
+            <h1>Keep the answer<br />beside its source.</h1>
+            <p>{{SUMMARY}}</p>
+          </div>
+          <aside class="margin">
+            <p>
+              One local user.<br />English text documents.<br />No cloud model
+              calls.
+            </p>
+            <a href="{{RELEASE}}">Local release v{{VERSION}} ↗</a>
+          </aside>
+        </div>
+        <figure id="read">
+          <img
+            src="{{SCREEN_0}}"
+            alt="Actual source-quotes workspace with the original synthetic handbook passage"
+          />
+          <figcaption>
+            <b>1.</b> Source-quotes mode. The real PDF passage retains its
+            extracted headers and original wording. The evidence column scrolls
+            independently; the question field stays in view.
+          </figcaption>
+        </figure>
+        <div class="reading">
+          <section>
+            <h2>Follow a claim back to the page.</h2>
+            <p>
+              Select the documents a question may use. Commonplace indexes real
+              text-based PDF, Markdown and text files with ONNX embeddings and
+              SQLite full-text search. Open a citation to inspect the retrieved
+              passage, read the full extracted page or download the original
+              file.
+            </p>
+            <p>
+              The sample handbook says the annual learning allowance is
+              <b>USD 800 per teammate</b> on page 2. It is an original synthetic
+              fixture, not a client document or an employment claim.
+            </p>
+            <blockquote>
+              “The annual learning allowance is USD 800 per teammate.”<cite
+                >studio-handbook.pdf · page 2 · synthetic fixture</cite
+              >
+            </blockquote>
+          </section>
+          <aside class="margin">
+            <p>
+              <b>Source discipline</b><br />A reference locates text. It does
+              not prove that a generated interpretation is correct.
+            </p>
+            <p>
+              Unsupported local AI answers can be withheld. The current native
+              check refused the allowance question when the handbook was
+              excluded.
+            </p>
+          </aside>
+        </div>
+        <section id="modes">
+          <p class="folio">Field note 02 · Two explicit modes</p>
+          <h2>Extract a passage. Or generate locally.</h2>
+          <div class="mode-columns">
+            <section>
+              <h3>Source quotes</h3>
+              <p>
+                The default installation extracts actual source text. It does
+                not simulate an AI-generated answer and needs no provider key.
+              </p>
+            </section>
+            <section>
+              <h3>Local AI answer</h3>
+              <p>
+                An optional pinned Qwen3 model runs through MLX on Apple Silicon
+                with Metal. It generates an answer, checks citation identifiers
+                and can withhold a result. It still requires human source
+                review.
+              </p>
+            </section>
+          </div>
+          <figure>
+            <img
+              src="{{SCREEN_4}}"
+              alt="Actual on-device Qwen3 answer with the supporting PDF passage"
+            />
+            <figcaption>
+              <b>2.</b> Actual optional local model answer from the current
+              interface. A separate native model/restart test checks inference,
+              page citations, persisted answers and interrupted work. The
+              historical 15/17 synthetic evaluation is a bounded observation,
+              not a general accuracy rate.
+            </figcaption>
+          </figure>
+        </section>
+        <div class="reading library">
+          <section>
+            <h2>A small, inspectable library.</h2>
+            <figure>
+              <img
+                src="{{SCREEN_1}}"
+                alt="Actual document library filtered to the studio handbook"
+              />
+              <figcaption>
+                <b>3.</b> Library search applied to three real indexed synthetic
+                documents.
+              </figcaption>
+            </figure>
+            <p>
+              Upload handling enforces file size and format limits. Exact
+              duplicate bytes are detected; unreadable PDFs show a parse error.
+              Removing a document also removes dependent conversations and index
+              entries.
+            </p>
+          </section>
+          <aside class="margin">
+            <p>{{STACK}}</p>
+            <p>{{BOUNDARY}}</p>
+          </aside>
+        </div>
+        <section id="install" class="install">
+          <p class="folio">Field note 03 · Reproduce it</p>
+          <h2>Bring a document and a question.</h2>
+          <p>
+            Node 26+ and Python 3.13+. Installation downloads the pinned
+            embedding model separately; model weights stay outside Git.
+          </p>
+          <pre id="install-command">
+git clone https://github.com/SemmAlexx/commonplace.git
+cd commonplace
+node scripts/product.mjs install
+node scripts/product.mjs start</pre
+          >
+          <button id="copy-command">Copy commands</button
+          ><span id="copy-status" role="status"></span>
+          <p>
+            Open {{LOCAL_URL}}. For optional on-device generation on Apple
+            Silicon, add <code>--with-generator</code> to both install and
+            start. Keep private workspace state; no public login is needed.
+          </p>
+          <p>
+            <a href="{{REPO}}/blob/main/docs/USER_GUIDE.md"
+              >Setup and recovery guide ↗</a
+            >
+            ·
+            <a href="{{REPO}}/blob/main/docs/VERIFICATION.md"
+              >Verification record ↗</a
+            >
+          </p>
+        </section>
+        <details>
+          <summary>
+            Historical 1.0 video — former CiteDesk name and interface
+          </summary>
+          <p>
+            This earlier recording shows the working inference and source
+            workflow. The current 1.2 interface is shown in the screenshots
+            above.
+          </p>
+          <video controls preload="none" src="{{VIDEO}}"></video>
+        </details>
+      </article>
+    </main>
+    <footer>
+      Commonplace · MIT licensed source · Public reading notes; application runs
+      locally.
+    </footer>
+  </body>
+</html>
