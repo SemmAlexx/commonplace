@@ -1,5 +1,10 @@
 # Commonplace
 
+**Current release: [Commonplace 1.2.0](https://github.com/SemmAlexx/commonplace/releases/tag/v1.2.0).** Reading workspace: selected documents, actual source quotes, optional local AI answer and original page evidence. [Current product captures](https://semmalexx.github.io/commonplace/) · [Design checks](design-qa.md) · [Name and compatibility](docs/NAME_CHANGE.md).
+
+The full application runs locally. Public pages contain actual captures and a clearly labelled historical 1.0 recording. English, text-based files and one local user. No OCR, cloud synchronization or hosted service. Source quotes are extractive; generated answers can fail citation checks and be withheld. The published 15/17 model-evaluation result is not general accuracy.
+
+
 **Local product release 1.2** · [Watch the real product](https://semmalexx.github.io/commonplace/) · [Download release](https://github.com/SemmAlexx/commonplace/releases/tag/v1.2.0) · [User guide](docs/USER_GUIDE.md) · [Released scope](docs/RELEASE_SCOPE.md)
 
 The public walkthrough contains actual screens and a real local recording. Install the full application on your own machine with the prerequisite check, installer and launcher in the user guide.

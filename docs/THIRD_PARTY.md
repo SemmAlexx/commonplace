@@ -49,3 +49,7 @@ claims that no vulnerability can exist or appear later.
 
 This is a dependency/license metadata review, not a legal opinion or a model
 behavior/safety certification.
+
+## Current 1.2 presentation
+
+Current product screenshots are actual captures of original synthetic local workflows. Generated images under docs/design are labelled visual targets and are not product screenshots or browser evidence. System fonts are not redistributed. The only added locked package relative to the previous main release is Phosphor React 2.1.10 (MIT); other package versions remain unchanged. Original dependency licenses and notices remain applicable.

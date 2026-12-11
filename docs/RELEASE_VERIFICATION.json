@@ -1,53 +1,34 @@
 {
-  "release": "1.0.0",
+  "release": "1.2.0",
   "checked": "2026-12-11",
-  "platform": "macOS Apple Silicon",
-  "scope": "Original complete local workflow; public site is a recorded product walkthrough, not a hosted backend.",
-  "lockedInstallAndProductionBuild": true,
-  "prerequisiteCheck": true,
-  "checks": [
+  "product": "Commonplace",
+  "previousName": "CiteDesk",
+  "repositorySlug": "commonplace",
+  "concept": "Reading workspace: selected documents, actual source quotes, optional local AI answer and original page evidence",
+  "implementationCommit": "e4578b327944edc7de8fc536a45dc4204333b589",
+  "implementationCiRun": "https://github.com/SemmAlexx/citedesk/actions/runs/48828997602",
+  "ciConclusion": "success",
+  "domainOrContractChecksPassed": 14,
+  "browserScenariosPassed": 11,
+  "additionalNativeIntegrationChecksPassed": 1,
+  "nativeProductionBuildPassed": true,
+  "nativeInAppBrowserFlowsPassed": true,
+  "designQa": "passed",
+  "pairedVisualEvidence": "../design-qa.md",
+  "dependencyChangesComparedWithPreviousMain": [
     {
-      "check": "backend",
-      "exitCode": 0,
-      "summary": [
-        "14 passed, 1 deselected, 1 warning in 0.25s"
-      ]
-    },
-    {
-      "check": "native-integration",
-      "exitCode": 0,
-      "summary": [
-        "1 passed, 14 deselected, 1 warning in 3.69s"
-      ]
-    },
-    {
-      "check": "python-dependencies",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "browser",
-      "exitCode": 0,
-      "summary": [
-        "11 passed (11.5s)"
-      ]
-    },
-    {
-      "check": "npm-audit",
-      "exitCode": 0,
-      "summary": []
-    },
-    {
-      "check": "showcase-build",
-      "exitCode": 0,
-      "summary": []
+      "package": "node_modules/@phosphor-icons/react",
+      "before": null,
+      "after": "2.1.10",
+      "license": "MIT"
     }
   ],
-  "thirdPartyDependencyLocksUnchanged": [
-    "frontend/package-lock.json",
-    "requirements-mlx.lock",
-    "requirements.lock"
-  ],
-  "originalSyntheticPublicExamples": true,
-  "modelEvaluationRetained": "15/17; see original verification record"
+  "privateStateExcluded": true,
+  "originalSyntheticExamples": true,
+  "publicCaptures": "Current 1.2 application; real retained state",
+  "video": "Historical 1.0 recording, explicitly labelled with previous interface/name",
+  "previousReleaseRecord": "evidence/release-1.0.0-verification.json",
+  "scope": "English, text-based files and one local user. No OCR, cloud synchronization or hosted service. Source quotes are extractive; generated answers can fail citation checks and be withheld. The published 15/17 model-evaluation result is not general accuracy.",
+  "finalPublicationGate": "Exact final source CI, source/history secret scan, license/privacy/large-file review, source/archive equality, release download hashes and every live public file are required before completion.",
+  "browserMode": "Default Source quotes, real ONNX/FTS backend on Ubuntu 22.04. Optional MLX separately passed actual native inference/restart and native UI checks. Historical 15/17 model evaluation remains bounded and unchanged."
 }

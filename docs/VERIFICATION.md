@@ -65,3 +65,9 @@ weights are included. Dated advisory results and license review are linked from
 macOS; Linux CI checks contracts/types/build, not MLX. Windows is unsupported.
 OCR, multilingual performance, authentication, public service deployment and robust
 prompt-injection resistance were not qualified by this work.
+
+## Current 1.2 release
+
+**Commonplace 1.2.0** uses a distinct working interface: Reading workspace: selected documents, actual source quotes, optional local AI answer and original page evidence. Current captures come from the actual local application. [Paired design QA](../design-qa.md) and [implementation CI](https://github.com/SemmAlexx/commonplace/actions/runs/48828997602) record the observations; the original verification below remains historical evidence. The retained 1.0 video shows the earlier name/interface.
+
+14 domain/contract checks and 11 browser scenarios passed on the implementation commit, plus 1 separate native integration check. English, text-based files and one local user. No OCR, cloud synchronization or hosted service. Source quotes are extractive; generated answers can fail citation checks and be withheld. The published 15/17 model-evaluation result is not general accuracy.
