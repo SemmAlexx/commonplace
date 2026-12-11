@@ -1,0 +1,47 @@
+{
+  "slug": "citedesk",
+  "name": "CiteDesk",
+  "tagline": "Your documents. Answers with sources.",
+  "summary": "A local document workspace with actual hybrid retrieval, source-page citations, portable evidence and optional on-device MLX generation.",
+  "stack": "React \u00b7 TypeScript \u00b7 FastAPI \u00b7 SQLite FTS5 \u00b7 ONNX \u00b7 MLX",
+  "localUrl": "http://127.0.0.1:8792",
+  "postgres": false,
+  "python": true,
+  "pythonApp": true,
+  "start": [
+    "-m",
+    "citedesk"
+  ],
+  "screens": [
+    [
+      "docs/images/answer-evidence.png",
+      "Answer and source"
+    ],
+    [
+      "docs/images/library.png",
+      "Document library"
+    ],
+    [
+      "docs/images/empty-workspace.png",
+      "Empty workspace"
+    ],
+    [
+      "docs/images/mobile.png",
+      "Mobile"
+    ]
+  ],
+  "video": "docs/walkthrough.webm",
+  "guide": "docs/DEMO.md",
+  "verification": "docs/VERIFICATION.md",
+  "checks": "14 contract checks, one native model/restart scenario and 11 Chromium workflows; the separate synthetic model evaluation retains its observed 15/17 result",
+  "flow": [
+    "Load the synthetic documents or upload text-based PDF, Markdown or text files.",
+    "Choose which documents a question may use and run actual semantic + keyword retrieval.",
+    "Use Source quotes, or explicitly install/enable local MLX generation on Apple Silicon.",
+    "Open the original page/passages, retain conversation history and download JSON evidence."
+  ],
+  "boundary": "English, text-based files and one local user. No OCR, cloud synchronization or hosted service. Source quotes are extractive; generated answers can fail citation checks and be withheld. The published 15/17 model-evaluation result is not general accuracy.",
+  "state": "Keep private .citedesk state for documents/history. Model weights are separately downloaded into .models and never included in releases. Stop the worker before copying workspace files.",
+  "access": "No provider key or sign-in is needed. Install uses source-quotes mode by default. Add --with-generator to both install and start for actual MLX generation on Apple Silicon.",
+  "version": "1.0.0"
+}
