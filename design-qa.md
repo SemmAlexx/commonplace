@@ -25,3 +25,5 @@ A separate editorial reading-notes page uses current real captures for Source qu
 ## Limits
 
 One local English-text workspace, with explicit file/size limits. No OCR, cloud sync, hosted service or general accuracy claim. The historical 15/17 synthetic model evaluation remains unchanged and bounded to its original dataset.
+
+The first GitHub browser attempt could not launch Chromium: Ubuntu 24.04 restricted its user-namespace sandbox. No application scenario ran. The gate uses Ubuntu 22.04, retaining chromiumSandbox: true; browser protection is not disabled.
